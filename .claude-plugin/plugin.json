@@ -1,6 +1,6 @@
 {
   "name": "kde-agent-workspace",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "description": "Give Claude its own KDE Plasma virtual desktop, or a headless sandbox KWin on a private bus: list desktops, create a \"Claude\" or \"AI Agents\" desktop, launch and test GUI or terminal apps there without taking over the user's screen (AT-SPI input, KWin window capture), bind the agent desktop to its own display output. Plasma 6 on Wayland.",
   "author": {
     "name": "Daniel Rosehill",

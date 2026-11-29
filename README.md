@@ -91,6 +91,10 @@ moving windows to an output were verified live on 2026-10-19. The Plasma ≥ 6.7
 per-output binding is built from KWin source and has not yet been run. See the skill for
 what to report if it fails.
 
+## Complementary plugins
+
+- [`agent-browsers`](https://github.com/danielrosehill/Agent-Browsers-Plugin): Give the agent its own browsers: a typed registry (local, LAN, VPS), on its own virtual desktop on KDE
+
 ## License
 
 MIT
